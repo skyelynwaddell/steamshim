@@ -1,0 +1,263 @@
+[gd_scene load_steps=6 format=3 uid="uid://br7018wlcmo71"]
+
+[ext_resource type="Script" uid="uid://jicpfl3upwv2" path="res://main.gd" id="1_ig7tw"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_7dm0k"]
+size = Vector2(100, 100)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7dm0k"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_ig7tw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ig7tw"]
+bg_color = Color(0.45098, 0.431373, 0.431373, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_ig7tw")
+game_path = "C:\\\\Users\\\\skyes\\\\Documents\\\\qengine"
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_right = 1152.0
+offset_bottom = 648.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 104.0
+offset_right = 519.0
+offset_bottom = 360.0
+texture = SubResource("PlaceholderTexture2D_7dm0k")
+
+[node name="Panel2" type="Panel" parent="Control"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_7dm0k")
+
+[node name="Panel" type="Panel" parent="Control"]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 376.0
+offset_right = 520.0
+offset_bottom = 552.0
+
+[node name="Panel3" type="Panel" parent="Control"]
+layout_mode = 0
+offset_left = 632.0
+offset_top = 104.0
+offset_right = 1088.0
+offset_bottom = 256.0
+mouse_filter = 2
+
+[node name="Panel4" type="Panel" parent="Control/Panel3"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 24.0
+offset_right = 320.0
+offset_bottom = 88.0
+
+[node name="Avatar" type="TextureButton" parent="Control/Panel3"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 336.0
+offset_top = 24.0
+offset_right = 436.0
+offset_bottom = 124.0
+mouse_default_cursor_shape = 2
+texture_normal = SubResource("PlaceholderTexture2D_ig7tw")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="lblUsername" type="Label" parent="Control/Panel3"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 223.0
+offset_bottom = 67.0
+scale = Vector2(1.48935, 1.48935)
+text = "skyesclouddeveloper"
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="lblLevel" type="Label" parent="Control/Panel3"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 24.0
+offset_top = 88.0
+offset_right = 222.0
+offset_bottom = 116.0
+scale = Vector2(1.53526, 1.53526)
+text = "Lv 100"
+vertical_alignment = 1
+
+[node name="btnPlay" type="Button" parent="Control"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 816.0
+offset_top = 472.0
+offset_right = 1088.0
+offset_bottom = 552.0
+text = "PLAY"
+
+[node name="btnCreateLobby" type="Button" parent="Control"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 632.0
+offset_top = 272.0
+offset_right = 768.0
+offset_bottom = 312.0
+text = "Create Lobby"
+
+[node name="btnJoinLobby" type="Button" parent="Control"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 632.0
+offset_top = 320.0
+offset_right = 768.0
+offset_bottom = 360.0
+text = "Join Lobby"
+
+[node name="btnGetLobbies" type="Button" parent="Control"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 632.0
+offset_top = 368.0
+offset_right = 768.0
+offset_bottom = 408.0
+text = "Get Lobbies"
+
+[node name="lblLobbyID" type="TextEdit" parent="Control"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 776.0
+offset_top = 320.0
+offset_right = 1088.0
+offset_bottom = 360.0
+placeholder_text = "Enter lobby ID..."
+
+[node name="Label" type="Label" parent="."]
+offset_left = 8.0
+offset_top = 600.0
+offset_right = 365.0
+offset_bottom = 649.0
+scale = Vector2(0.8053, 0.8053)
+text = "Terms of Service | Privacy Policy
+Copyright Skyescloud 2025 All Rights Reserved"
+
+[node name="Label5" type="Label" parent="."]
+offset_left = 72.0
+offset_top = 384.0
+offset_right = 618.0
+offset_bottom = 414.0
+scale = Vector2(0.8053, 0.8053)
+text = "News & Updates"
+
+[node name="Label8" type="Label" parent="."]
+offset_left = 72.0
+offset_top = 416.0
+offset_right = 618.0
+offset_bottom = 491.0
+scale = Vector2(0.8053, 0.8053)
+text = "Battling Boxers! | 03/23/2025
+The description of the content of the news updates could go here or something idek"
+autowrap_mode = 3
+
+[node name="Label2" type="Label" parent="."]
+offset_left = 24.0
+offset_right = 302.0
+offset_bottom = 34.0
+scale = Vector2(1.17659, 1.17659)
+text = "v1.28.30"
+vertical_alignment = 1
+
+[node name="lblSteamStatus" type="Label" parent="."]
+unique_name_in_owner = true
+offset_left = 896.0
+offset_right = 1093.0
+offset_bottom = 34.0
+scale = Vector2(1.17659, 1.17659)
+text = "Connecting to Steam..."
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="."]
+offset_left = 64.0
+offset_top = 40.0
+offset_right = 257.0
+offset_bottom = 68.0
+scale = Vector2(2.32678, 2.32678)
+text = "Game Launcher"
+vertical_alignment = 1
+
+[node name="QuitLauncher" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="Panel" type="Panel" parent="QuitLauncher"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="Panel2" type="Panel" parent="QuitLauncher"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -320.0
+offset_top = -132.0
+offset_right = 320.0
+offset_bottom = 124.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ig7tw")
+
+[node name="Label" type="Label" parent="QuitLauncher"]
+layout_mode = 0
+offset_left = 296.0
+offset_top = 240.0
+offset_right = 859.0
+offset_bottom = 328.0
+text = "Currently in a game session...
+Please close the game client before
+attempting to close the game launcher."
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="QuitLauncher"]
+layout_mode = 0
+offset_left = 480.0
+offset_top = 368.0
+offset_right = 672.0
+offset_bottom = 424.0
+text = "Okay"
+
+[connection signal="pressed" from="Control/Panel3/Avatar" to="." method="OpenSteamOverlay"]
+[connection signal="pressed" from="Control/btnPlay" to="." method="Play"]
+[connection signal="pressed" from="Control/btnCreateLobby" to="." method="CreateLobby"]
+[connection signal="pressed" from="Control/btnJoinLobby" to="." method="JoinLobby"]
+[connection signal="pressed" from="Control/btnGetLobbies" to="." method="GetLobbies"]
+[connection signal="pressed" from="QuitLauncher/Button" to="." method="HideQuitMenu"]
